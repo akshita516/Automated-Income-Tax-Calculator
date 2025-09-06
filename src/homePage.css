@@ -1,0 +1,111 @@
+.buttonStyle
+{
+    color:white;
+}
+
+.buttonStyle:hover
+{
+    background-color:white;
+    border-color: white;
+    color: black;
+}
+
+.primeLogo
+{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+.verticalTab
+{
+    color:rgba(173, 173, 173, 0.521);
+    font-size:20px;
+}
+
+.languages
+{
+    width:930px;
+}
+
+.row
+{
+    width:800px;
+}
+
+.textHeading
+{
+    color:white;
+    font-weight: bold;
+}
+
+.textBody
+{
+    color:white;
+    font-size: large;
+    font-weight:bold;
+}
+
+.containerBody
+{
+    margin:30px;
+}
+
+.bodyButton
+{
+    align-self : center;
+    text-align: center;
+    font-weight:bold;
+}
+
+.imageStyle
+{
+    /*display:flex;
+    flex-direction:column;*/
+    vertical-align:bottom;
+    width:250px;
+    float:right;
+    height:350px;
+    border-radius: 13px;
+    padding:10px;
+}
+
+.container1Body
+{
+    margin-top:100px;
+}
+
+.pictureStyle
+{
+    display:flex;
+    flex-wrap: wrap;
+    flex-direction:column;
+}
+
+.thumbnailImg
+{
+    width:190px;
+    height:150px;
+    border-radius: 10px;
+    margin-bottom:10px;
+    margin-left:10px;
+}
+
+.footerStyle
+{
+    text-align: center;
+    padding: 30px;
+    margin:10px;
+}
+
+.linkStyle
+{
+    color:rgb(8, 172, 226);
+    text-decoration: None;
+}
+
+#customImage{
+    position: absolute;
+    right: 0;
+    margin: 20px;
+}

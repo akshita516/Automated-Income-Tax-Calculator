@@ -1,0 +1,61 @@
+.upperLogo {
+    display: block;
+    margin: 20px auto;
+}
+.container-fluid {
+    justify-content: center;
+    align-items: flex-start; 
+    height: 100px; 
+}
+
+.form-control{
+    height: auto;
+    width: 350px;
+}
+
+.buttons{
+    width: 300px;
+    padding: 2px;
+}
+
+.forgot-password {
+    display: none;
+    margin-top: 10px;
+    color: rgb(121, 179, 189);
+    cursor: pointer;
+}
+
+.toggle-link {
+    color: rgb(121, 179, 189);
+    text-decoration: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.toggle-link i {
+    margin-left: 5px;
+    transition: transform 0.3s ease;
+}
+
+.toggle-link.active i {
+    transform: rotate(180deg);
+}
+
+.newUser{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.footerItems{
+    font-size: 12px;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    margin: 20px;
+}
+

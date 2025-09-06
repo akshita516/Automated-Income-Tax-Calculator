@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+    <link rel="stylesheet" href="../src/signIn.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="../src/signIn.js"></script>
+    <link rel="icon" type="image/x-icon" href="./assets/signInIcon.ico">
+    <title>Amazon Shopping</title>
+</head>
+<body>
+    <div class="container-fluid">
+        <!--LOGO DISPLAY-->
+        <div class="justify-content-center">
+            <img src="./assets/primeLogo2.png" class="upperLogo" style="height: 60px; width: 140px;">
+        </div>
+        <!--LOGO DISPLAY END-->
+
+        <!--SIGN IN FORM-->
+        <div id="form" class="form-control ps-4 justify-content-center upperLogo">
+            <h4 class="pt-3 pb-2">Sign In</h4>
+            <p style="margin: 0px; padding: 0px;"><b>Email or mobile phone number</b></p>
+            <input type="text" style="margin: 0px; padding: px; border-radius: 10px;" class="form-input buttons p-1">
+            <button class="btn btn-warning buttons mt-3 mb-3" style="border-radius: 20px;">Continue</button>
+            <div>
+                <small>By continuing you agree to Amazon
+                    <a style="color:rgb(146, 217, 230)" href="#">Conditions of Use and Privacy Notice</a>
+                </small>
+                <small>
+                    <a class="toggle-link mt-4" onclick="toggleForgotPassword()">
+                        <i class="fa fa-caret-down"></i>Need Help? 
+                    </a>
+                </small>
+                <div id="forgotPassword" style="font-size: 13px;" class="forgot-password ms-4">
+                    <a href="#" style="color:rgb(146, 217, 230);" >Forgot your password?</a>
+                </div>
+            </div>
+        </div>
+        <!--SIGN IN FORM ENDS-->
+
+        <!--NEW USER LOGIN BEGINS-->
+        <div class="newUser justify-content-center">
+            <div class="d-block">
+                <small style="color:cadetblue" class="justify-content-center line-text" >New to Amazon?</small>
+            </div>
+            <div class="d-block">
+                <button class="btn btn-light buttons mt-3 mb-3 justify-content-center" style="border-radius: 20px;">Create your Amazon account</button>
+            </div>
+        </div>
+        <!--NEW USER LOGIN ENDS-->
+
+        <!--FOOTER-->
+        <div class="footerDesign">
+            <small class="footerItems" style="color:cadetblue;">
+                <div>Terms and Privacy Notice</div>
+                <div>Send us feedback</div>
+                <div>Help</div>
+            </small>
+        </div>
+        <!--FOOTER ENDS-->
+    </div>
+</body>
+</html>
